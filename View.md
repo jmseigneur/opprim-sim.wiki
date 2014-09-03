@@ -6,5 +6,5 @@ View menu
 
 ![Muses GUI view assets menu](https://github.com/jmseigneur/opprim-sim/blob/master/Muses%20Sim/images/viewassets.png)
 
-![Muses GUI clues and threats menu](https://github.com/jmseigneur/opprim-sim/blob/master/Muses%20Sim/images/cluesthreatstable.png)
+![Muses GUI clues and threats menu](https://github.com/jmseigneur/opprim-sim/blob/master/Muses%20Sim/images/cluesthreattable.png)
 
