@@ -4,9 +4,9 @@ Configure menu
 
 ![Muses GUI assets menu](https://github.com/jmseigneur/opprim-sim/blob/master/Muses%20Sim/images/assets.png)
 
-![Muses GUI users menu](https://github.com/jmseigneur/opprim-sim/blob/master/Muses%20Sim/images/users.png)
+![Muses GUI users menu](https://github.com/jmseigneur/opprim-sim/blob/master/Muses%20Sim/images/user.png)
 
-![Muses GUI risk policies menu](https://github.com/jmseigneur/opprim-sim/blob/master/Muses%20Sim/images/riskpolicies.png)
+![Muses GUI risk policies menu](https://github.com/jmseigneur/opprim-sim/blob/master/Muses%20Sim/images/riskpolicy.png)
 
 ![Muses GUI clues menu](https://github.com/jmseigneur/opprim-sim/blob/master/Muses%20Sim/images/clues.png)
 
