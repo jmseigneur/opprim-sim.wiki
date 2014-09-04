@@ -9,7 +9,7 @@ The configure menu presents several options to configure the OPPRIM simulation t
 4. The clues option lets the user to add new clues to be used attached to an access request for simulation purposes.
 5. Finally the opportunities option allows to define new opportunities attached to a certain access request in the simulation.
 
-Following we will explain the functionality of all these options in detail:
+Following we will explain the functionality of all these options in detail.
 
 ### Assets
 ![Muses GUI assets menu](https://github.com/jmseigneur/opprim-sim/blob/master/Muses%20Sim/images/assets.png)
