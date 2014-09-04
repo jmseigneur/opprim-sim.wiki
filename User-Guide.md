@@ -1,3 +1,4 @@
+## User Guide
 The aim of this section and its subsections is to explain how to use the graphical user interface (GUI) of the OPPRIM Simulator.
 
 The main application window and its different menus, which will be explained following, can be seen below:
