@@ -14,10 +14,14 @@ Following we will explain the functionality of all these options in detail.
 ### User Requests Asset
 ![Muses GUI asset request simulation menu](https://github.com/jmseigneur/opprim-sim/blob/master/Muses%20Sim/images/assetrequestsim.png)
 
+### Multi-Agent Simulation
 ![Muses GUI multi-agent simulation menu](https://github.com/jmseigneur/opprim-sim/blob/master/Muses%20Sim/images/multiagent.png)
 
+### Security Incident on Asset
 ![Muses GUI security incident menu](https://github.com/jmseigneur/opprim-sim/blob/master/Muses%20Sim/images/incidentonasset.png)
 
+### Data Breach Calculator
 ![Muses GUI data breach menu](https://github.com/jmseigneur/opprim-sim/blob/master/Muses%20Sim/images/calculator.png)
 
+### Privacy Shield
 ![Muses GUI privacy shield menu](https://github.com/jmseigneur/opprim-sim/blob/master/Muses%20Sim/images/privacyshield.png)
