@@ -1,6 +1,11 @@
-Configure menu
+The configure menu presents several options to configure the OPPRIM simulation tool and to add the required elements in order to run simulations, as presented in the following figure:
 
 ![Muses GUI config menu](https://github.com/jmseigneur/opprim-sim/blob/master/Muses%20Sim/images/opprim-sim-conf.png)
+
+1. The asset option lets the user to add an asset and its cost, in order to use it later on in an access request.
+2. The users option allows to create new users which will be doing access requests later on.
+3. The risk policies sub-menu presents the user with an interface to create new risk policies.
+4.
 
 ![Muses GUI assets menu](https://github.com/jmseigneur/opprim-sim/blob/master/Muses%20Sim/images/assets.png)
 
