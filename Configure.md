@@ -1,3 +1,5 @@
+## Configure Menu
+
 The configure menu presents several options to configure the OPPRIM simulation tool and to add the required elements in order to run simulations, as presented in the following figure:
 
 ![Muses GUI config menu](https://github.com/jmseigneur/opprim-sim/blob/master/Muses%20Sim/images/opprim-sim-conf.png)
@@ -7,6 +9,8 @@ The configure menu presents several options to configure the OPPRIM simulation t
 3. The risk policies sub-menu presents the user with an interface to create new risk policies.
 4. The clues option lets the user to add new clues to be used attached to an access request for simulation purposes.
 5. Finally the opportunities option allows to define new opportunities attached to a certain access request in the simulation.
+
+Following we will explain the functionality of all these options in detail:
 
 ![Muses GUI assets menu](https://github.com/jmseigneur/opprim-sim/blob/master/Muses%20Sim/images/assets.png)
 
