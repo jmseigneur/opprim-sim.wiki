@@ -31,20 +31,20 @@ After adjusting all these parameters the simulation can be run, generating a new
 
 The aim of this simulation is similar to the previous one, but for large scale scenarios. Through the interface, the user can adjust several parameters to fine tune the simulation, that we detail following the numbering of the image above:
 
-1.
-2.
-3.
-4.
-5.
-6.
-7.
-8.
-9.
-10.
-11.
-12.
+1. Sets the amount of users to simulate, from 1 to 10000 (upper limit for memory reasons), generating them automatically on the fly with a fixed hourly salary of 200 and a trust level either randomly assigned or fixed by the user in option 5.
+2. Sets the amount of different assets to be generated and used in the simulation, from 1 to 10000, generating them with a fixed value of 10000.
+3. Lets the user to specify the amount of access requests each user is going to perform.
+4. Allows to force that each access request of the same user is directed against a different asset each time, global amount of assets permitting.
+5. Sets the trust value for each of the users to be generated, either randomly or all set to a fixed value chosen by the user, from 0 to 1 inclusive.
+6. Sets the % of users who will give up the access request due to distraction.
+7. Sets the % of users who will give up the access request due to excessive risk.
+8. Lets the user to specify whether random risk policies should be used for each access request simulation or a fixed one should be always used.
+9. Sets the likelihood of the asset taking part on an access request being compromised. This flags directly the access requests to compromised or cleared from security incidents for simulation purposes.
+10. Allows to force that each access request of the same user is directed against the same asset each time.
+11. Specifies whether the simulation should take into account opportunities or only threat risks.
+12. Specifies whether the simulation will present the user with a risk treatment in case of excessive risk detected (experimental, not implemented yet).
 
-After adjusting all these parameters the simulation can be run, generating a new access request, a threat specific to the situation, which might have happened already before or might be new, and an access decision based on the threat probability, the cost-benefit of the opportunity weighted against the threat and the selected risk policy.
+After adjusting all these parameters the simulation can be run, generating an amount of access requests equal to the amount of users multiplied by the amount of access requests per user, one threat specific to each situation, which might have happened already before or might be new, and access decisions based on the probability of each threat, the cost-benefit of the opportunity weighted against the threat and the selected risk policy.
 
 ### Security Incident on Asset
 ![Muses GUI security incident menu](https://github.com/jmseigneur/opprim-sim/blob/master/Muses%20Sim/images/incidentonasset.png)
