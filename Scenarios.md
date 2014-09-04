@@ -24,10 +24,27 @@ In this mode, the user can simulate a single access request coming from a specif
 6. Determines the likelihood that a user will not access the asset because of external distractions or timeouts.
 7. Determines the behaviour of the user regarding whether she will give up if a risk treatment or announcement is presented at the time of requesting an asset.
 
-After adjusting all these parameters the simulation can be run, generating a new access request, a threat specific to the situation, which might have happened already before or be new and an access decision based on the threat probability, the cost-benefit of the opportunity weighted against the threat and the selected risk policy.
+After adjusting all these parameters the simulation can be run, generating a new access request, a threat specific to the situation, which might have happened already before or might be new, and an access decision based on the threat probability, the cost-benefit of the opportunity weighted against the threat and the selected risk policy.
 
 ### Multi-Agent Simulation
 ![Muses GUI multi-agent simulation menu](https://github.com/jmseigneur/opprim-sim/blob/master/Muses%20Sim/images/multiagent.png)
+
+The aim of this simulation is similar to the previous one, but for large scale scenarios. Through the interface, the user can adjust several parameters to fine tune the simulation, that we detail following the numbering of the image above:
+
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+10.
+11.
+12.
+
+After adjusting all these parameters the simulation can be run, generating a new access request, a threat specific to the situation, which might have happened already before or might be new, and an access decision based on the threat probability, the cost-benefit of the opportunity weighted against the threat and the selected risk policy.
 
 ### Security Incident on Asset
 ![Muses GUI security incident menu](https://github.com/jmseigneur/opprim-sim/blob/master/Muses%20Sim/images/incidentonasset.png)
