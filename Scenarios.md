@@ -49,8 +49,17 @@ After adjusting all these parameters the simulation can be run, generating an am
 ### Security Incident on Asset
 ![Muses GUI security incident menu](https://github.com/jmseigneur/opprim-sim/blob/master/Muses%20Sim/images/incidentonasset.png)
 
+This option provides a manual way to flag access requests as compromised or free of security incidents. Its aim is to simulate the detection or absence of a security incident after simulating a single access request from the user requests asset panel. After flagging a request, its associated threat get updated consequently recalculating the amount of total occurrences of the threat and the amount of bad outcomes.
+
 ### Data Breach Calculator
 ![Muses GUI data breach menu](https://github.com/jmseigneur/opprim-sim/blob/master/Muses%20Sim/images/calculator.png)
 
+This panel interfaces with [Symantec's Data Breach Calculator](http://www.databreachcalculator.com/), allowing the user to estimate the cost of a data breach given a set of parameters and options and the potential benefit associated with the amount of consultants of the company working regardless of the risk for a given amount of time with the assets to be compromised. It is divided in two sections, as can be seen in the previous figure:
+
+1. The first section allows to specify the characteristics of the company, the nature of the assets to be compromised and the company's security policies and measures and returns an estimate of the cost that would be incurred were those assets to be compromised.
+2. The second sections allows for a calculation of the benefit yielded by the consultants of the company working for a set amount of hours per month outside the company's premises based on their hourly salary.
+
 ### Privacy Shield
 ![Muses GUI privacy shield menu](https://github.com/jmseigneur/opprim-sim/blob/master/Muses%20Sim/images/privacyshield.png)
+
+Very similar to the security incident reporting interface, this panel depicted in the image above allows to pick a given access request and anonymize it by removing the user linked to it from both the request and the threat associated to it, while keeping all the rest of the data for probability computation and statistical data purposes. It is used to comply with the privacy laws present in most of the countries, where the data cannot be linked to a given user after a period of time and thus, should be anonymized. 
