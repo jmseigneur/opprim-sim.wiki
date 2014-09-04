@@ -4,4 +4,4 @@
 
 ![Muses GUI main window](https://github.com/jmseigneur/opprim-sim/blob/master/Muses%20Sim/images/opprim-sim-gui-ex.png)
 
-Here you will find both 
+Here you will find both a technical explanation about the risk and trust engine and the elements used to infer decisions regarding access requests, as well as an user guide on how to use the simulation GUI.
