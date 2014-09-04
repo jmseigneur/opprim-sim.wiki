@@ -1,5 +1,5 @@
 ## View Menu
-The view menu aloows the user to consult the values and status of the different elements used in the OPPRIM simulation tool, as presented in the following figure:
+The view menu allows the user to consult the values and status of the different elements used in the OPPRIM simulation tool, as presented in the following figure:
 
 ![Muses GUI view menu](https://github.com/jmseigneur/opprim-sim/blob/master/Muses%20Sim/images/opprim-sim-view.png)
 
