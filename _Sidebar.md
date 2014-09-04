@@ -7,7 +7,6 @@
  2. [Risk Policy](https://github.com/jmseigneur/opprim-sim/wiki/Risk-Policy)
  2. [Metric](https://github.com/jmseigneur/opprim-sim/wiki/Metric)
 3. [User Guide](https://github.com/jmseigneur/opprim-sim/wiki/User-Guide)
- 3. [Main GUI](https://github.com/jmseigneur/opprim-sim/wiki/Main-GUI)
  3. [Configure](https://github.com/jmseigneur/opprim-sim/wiki/Configure)
  3. [View](https://github.com/jmseigneur/opprim-sim/wiki/View)
  3. [Scenarios](https://github.com/jmseigneur/opprim-sim/wiki/Scenarios)
