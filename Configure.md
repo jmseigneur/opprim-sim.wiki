@@ -1,5 +1,4 @@
 ## Configure Menu
-
 The configure menu presents several options to configure the OPPRIM simulation tool and to add the required elements in order to run simulations, as presented in the following figure:
 
 ![Muses GUI config menu](https://github.com/jmseigneur/opprim-sim/blob/master/Muses%20Sim/images/opprim-sim-conf.png)
@@ -12,7 +11,10 @@ The configure menu presents several options to configure the OPPRIM simulation t
 
 Following we will explain the functionality of all these options in detail:
 
+### Asset
 ![Muses GUI assets menu](https://github.com/jmseigneur/opprim-sim/blob/master/Muses%20Sim/images/assets.png)
+
+As can be seen in the previous image, the asset screen presents an interface in order to add a new asset, by specifying the name of it and its value. The asset type also needs to be selected and an outcome with a cost-benefit of the value of the asset is automatically created and linked to it.
 
 ![Muses GUI users menu](https://github.com/jmseigneur/opprim-sim/blob/master/Muses%20Sim/images/user.png)
 
