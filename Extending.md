@@ -5,7 +5,7 @@ The OPPRIM Simulator tool allows to extend or to change the risk and trust metri
 Simply put, the method _**decide**_ included in the java source file RealTimeRiskTrustEngineAnalysis.java inside the main package eu.muses.sim needs to be edited. This method can be found starting from the line 107 of the source file, and its original code can be seen following:
 
 `
-/**
+         /**
 	 * Decide.
 	 * 
 	 * @param riskEvents
