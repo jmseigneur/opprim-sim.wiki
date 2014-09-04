@@ -15,7 +15,7 @@ Following we will explain the functionality of all these options in detail.
 ![Muses GUI asset request simulation menu](https://github.com/jmseigneur/opprim-sim/blob/master/Muses%20Sim/images/assetrequestsim.png)
 
 ### Multi-Agent Simulation
-![Muses GUI multi-agent simulation menu](https://github.com/jmseigneur/opprim-sim/blob/master/Muses%20Sim/images/multiagent1.png)
+![Muses GUI multi-agent simulation menu](https://github.com/jmseigneur/opprim-sim/blob/master/Muses%20Sim/images/multiagent.png)
 
 ### Security Incident on Asset
 ![Muses GUI security incident menu](https://github.com/jmseigneur/opprim-sim/blob/master/Muses%20Sim/images/incidentonasset.png)
