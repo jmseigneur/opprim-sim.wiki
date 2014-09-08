@@ -1,1 +1,3 @@
+## Opportunities
+
 Opportunity theory
