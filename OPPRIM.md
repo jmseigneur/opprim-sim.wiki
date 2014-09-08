@@ -22,3 +22,5 @@ And several other elements which play also an important part in the OPPRIM decis
 All these previous elements are combined and used in the OPPRIM decision making engine, resulting in the flow depicted in the following picture:
 
 ![OPPRIM flow](https://github.com/jmseigneur/opprim-sim/blob/master/Muses%20Sim/images/opprimflow.png)
+
+In the following subsections we will explain each of these previous elements and how they take part in the OPPRIM flow previously depicted.
