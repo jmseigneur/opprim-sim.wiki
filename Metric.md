@@ -1,4 +1,4 @@
-## Decision Metrics
+## Threat Metrics
 
 ### Initial Metric
 
@@ -20,3 +20,16 @@ By combining the probability of the threat itself with the trust level of the us
 ![Improved metric](https://github.com/jmseigneur/opprim-sim/blob/master/Muses%20Sim/images/improvedmetric.png)
 
 The aim of this metric is to allow users with high trust levels to slightly take higher risks, as they are more likely to have been involved in requests without security incidents detected and thus more reliable to take wiser decisions. 
+
+## Decision Metric
+
+After the threats linked to a given access request are created and their probabilities are updated, the costs of the potential threats are balanced with the benefits of the opportunity according to the defined risk policy.
+
+Depending on this balance and the risk policy, four main types of decision are possible as the outcome of the decision computation:
+
+* Granted: in this case, the user may not even have to be disturbed by a risk communication message saying that access has been granted, i.e., just being able to access the asset as usually.
+* Strong deny: in this case, the user sees a message that in this situation, she cannot access the requested asset and no risk treatment is possible to change that decision. The sequence of steps would end at this point.
+* Maybe: Access to the asset may be granted if risk treatments are applied. In this case, one or more possible risk treatments are displayed to the user as part of the risk communication. If the user successfully applies the
+risk treatments, then she may have access to her requested assets.
+* On your own risk: The decision corresponds to the usual case when a user is warned but she can add an exception
+and still access the asset. The risk communication of such a decision contains a list of detailed risks explaining to the user that she might decide to access the assets but that a number of detailed risks remain.
