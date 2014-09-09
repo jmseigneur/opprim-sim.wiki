@@ -26,3 +26,5 @@ The table of contents of this Wiki is as follows:
  3. [Scenarios](https://github.com/jmseigneur/opprim-sim/wiki/Scenarios)
  3. [Help](https://github.com/jmseigneur/opprim-sim/wiki/Help)
  3. [Extending the Risk and Trust Metric](https://github.com/jmseigneur/opprim-sim/wiki/Extending)
+
+You can also navigate this Wiki using the right-hand menu, we hope you enjoy!
