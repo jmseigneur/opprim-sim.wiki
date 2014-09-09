@@ -5,3 +5,24 @@
 ![Muses GUI main window](https://github.com/jmseigneur/opprim-sim/blob/master/Muses%20Sim/images/opprim-sim-gui-ex.png)
 
 Here you will find both a technical explanation about the risk and trust engine and the elements used to infer decisions regarding access requests, as well as an user guide on how to use the simulation GUI.
+
+The table of contents of this Wiki is as follows:
+
+1. [Home](https://github.com/jmseigneur/opprim-sim/wiki)
+2. [OPPRIM](https://github.com/jmseigneur/opprim-sim/wiki/OPPRIM)
+ 2. [Threats](https://github.com/jmseigneur/opprim-sim/wiki/Threat)
+ 2. [Opportunities](https://github.com/jmseigneur/opprim-sim/wiki/Opportunity)
+ 2. [Assets](https://github.com/jmseigneur/opprim-sim/wiki/Asset)
+ 2. [Clues](https://github.com/jmseigneur/opprim-sim/wiki/Clue)
+ 2. [Users](https://github.com/jmseigneur/opprim-sim/wiki/User)
+ 2. [Risk Communications and Risk Treatments](https://github.com/jmseigneur/opprim-sim/wiki/Risk Communications and Treatments)
+ 2. [Risk Policies](https://github.com/jmseigneur/opprim-sim/wiki/Risk Policy)
+ 2. [Access Requests](https://github.com/jmseigneur/opprim-sim/wiki/Access Request)
+ 2. [Security Incidents](https://github.com/jmseigneur/opprim-sim/wiki/Security Incidents)
+ 2. [Metrics](https://github.com/jmseigneur/opprim-sim/wiki/Metric)
+3. [User Guide](https://github.com/jmseigneur/opprim-sim/wiki/User-Guide)
+ 3. [Configure](https://github.com/jmseigneur/opprim-sim/wiki/Configure)
+ 3. [View](https://github.com/jmseigneur/opprim-sim/wiki/View)
+ 3. [Scenarios](https://github.com/jmseigneur/opprim-sim/wiki/Scenarios)
+ 3. [Help](https://github.com/jmseigneur/opprim-sim/wiki/Help)
+ 3. [Extending the Risk and Trust Metric](https://github.com/jmseigneur/opprim-sim/wiki/Extending)
