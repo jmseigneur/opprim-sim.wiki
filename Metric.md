@@ -2,9 +2,7 @@
 
 ### Initial Metric
 
-As an initial metric, we have aimed to devise one that is simple enough but still functional, in order to carry out a first battery of tests and simulations and to start collecting probability data and see how it behaves.
-
-Our initial threat metric works by pre assigning a probability of 0.5 to every new threat that is detected or introduced into the system, meaning that the likelihood of that threat happening is 50%, as we don’t count with historic data from where to infer more accurate probabilities for a new threat that has not been seen before.
+As an initial metric, we have aimed to devise one that is simple enough but still functional. Our initial threat metric works by pre assigning a probability of 0.5 to every new threat that is detected or introduced into the system, meaning that the likelihood of that threat happening is 50%, as we don’t count with historic data from where to infer more accurate probabilities for a new threat that has not been seen before.
 From there, we keep the count of the amount of times that potential threat has occurred, and also we keep the count of the amount of times out of the total that the potential threat has materialized as an actual threat with a bad outcome. With this data, and using the most elemental formula of probability, we compute the probability of a threat as follows:
 
 ![Initial metric](https://github.com/jmseigneur/opprim-sim/blob/master/Muses%20Sim/images/initialmetric.png)
