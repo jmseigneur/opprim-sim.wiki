@@ -27,6 +27,16 @@ In the users configuration screen, new users can be added by assigning a nicknam
 
 The risk policies interface presents the user with the possibility of defining new risk policies to use in the simulation, which will affect the decision computation function for a given access request. A new policy should specify its name, and a risk threshold value that will be used in the decision function for computation purposes.
 
+### Complex Risk Policies
+
+##### Complex Risk Policies Editor
+![Muses GUI complex risk policies editor](https://github.com/jmseigneur/opprim-sim/blob/master/Muses%20Sim/images/policy_editor_zoom.png)
+
+The risk policies interface presents the user with the possibility of defining new risk policies to use in the simulation, which will affect the decision computation function for a given access request. A new policy should specify its name, and a risk threshold value that will be used in the decision function for computation purposes.
+
+##### Complex Risk Policies Evaluator
+![Muses GUI complex risk policies evaluator](https://github.com/jmseigneur/opprim-sim/blob/master/Muses%20Sim/images/policy_evaluator_zoom.png)
+
 ### Clues
 ![Muses GUI clues menu](https://github.com/jmseigneur/opprim-sim/blob/master/Muses%20Sim/images/clues.png)
 
