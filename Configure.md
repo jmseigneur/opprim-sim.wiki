@@ -38,6 +38,7 @@ Following, we present and explain both the policy editor and the policy evaluato
 
 ##### Complex Risk Policies Editor
 ![Muses GUI complex risk policies editor](https://github.com/jmseigneur/opprim-sim/blob/master/Muses%20Sim/images/policy_editor_zoom.png)
+[Click to enlarge image](https://github.com/jmseigneur/opprim-sim/blob/master/Muses%20Sim/images/policy_editor_zoom.png)
 
 The complex Risk Policy GUI is composed of different dropdown lists which display each of the elements required to formulate a complex risk policy. It allows for quick and easy element selection and edition, but it does not check the correctness of the expression automatically, which is left to the user to verify. In later stages we might add auto-correcting or error detection functionalities.
 
@@ -45,6 +46,7 @@ Using the GUI, our textual policy presented in the introduction section will be 
 
 ##### Complex Risk Policies Evaluator
 ![Muses GUI complex risk policies evaluator](https://github.com/jmseigneur/opprim-sim/blob/master/Muses%20Sim/images/policy_evaluator_zoom.png)
+[Click to enlarge image](https://github.com/jmseigneur/opprim-sim/blob/master/Muses%20Sim/images/policy_evaluator_zoom.png)
 
 The policy evaluation GUI consists on a policy selector in order to choose the policy which is going to be evaluated and value assignment fields for each of the arguments that can be present in the complex policy.
 
