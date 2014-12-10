@@ -6,8 +6,9 @@ The configure menu presents several options to configure the OPPRIM simulation t
 1. The asset option lets the user to add an asset and its cost, in order to use it later on in an access request.
 2. The users option allows to create new users which will be doing access requests later on.
 3. The risk policies sub-menu presents the user with an interface to create new risk policies.
-4. The clues option lets the user to add new clues to be used attached to an access request for simulation purposes.
-5. Finally the opportunities option allows to define new opportunities attached to a certain access request in the simulation.
+4. The complex risk policies sub-menu provides an interface to create and afterwards evaluate complex policies.
+5. The clues option lets the user to add new clues to be used attached to an access request for simulation purposes.
+6. Finally the opportunities option allows to define new opportunities attached to a certain access request in the simulation.
 
 Following we will explain the functionality of all these options in detail.
 
