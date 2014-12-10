@@ -30,7 +30,10 @@ The risk policies interface presents the user with the possibility of defining n
 ### Complex Risk Policies
 Many times, even with a configured corporate security rule stating that someone cannot access any corporate data outside of the company premises, it would be beneficial for the company to let the user work outside the premises as long as certain costs and probabilities are met. It is the reason that we introduce a higher-level policy called the RiskPolicy on top of fixed corporate security rules and policies.
 
-In order to be able to implement such Risk Policies and to evaluate them, we have implemented a GUI that allows for easy complex policy creation and edition and a policy evaluator that uses the library [[EvalEx][https://github.com/uklimaschewski/EvalEx]] in order to evaluate the logical expression derived from the policy against any given values for the variables present in it.
+In order to be able to implement such Risk Policies and to evaluate them, we have implemented a GUI that allows for easy complex policy creation and edition and a policy evaluator that uses the library [EvalEx](https://github.com/uklimaschewski/EvalEx) in order to evaluate the logical expression derived from the policy against any given values for the variables present in it. We will use as example throughout the next sections the following textual policy:
+
+`IF the cost of the threat is lower than 5000 AND the probability of the threat happening is lower than 0.5 OR the benefit from taking the opportunity is higher than 10000 AND the probability of that opportunity turning into benefit is higher than 0.75 AND the overall probability of having a benefit from performing the action is higher than 0.65, THEN access is allowed by MUSES ELSE the access is denied but may be allowed if some risk treatments are carried out`
+
 Following, we present and explain both the policy editor and the policy evaluator functionalities.
 
 ##### Complex Risk Policies Editor
