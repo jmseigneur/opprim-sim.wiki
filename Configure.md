@@ -28,6 +28,10 @@ In the users configuration screen, new users can be added by assigning a nicknam
 The risk policies interface presents the user with the possibility of defining new risk policies to use in the simulation, which will affect the decision computation function for a given access request. A new policy should specify its name, and a risk threshold value that will be used in the decision function for computation purposes.
 
 ### Complex Risk Policies
+Many times, even with a configured corporate security rule stating that someone cannot access any corporate data outside of the company premises, it would be beneficial for the company to let the user work outside the premises as long as certain costs and probabilities are met. It is the reason that we introduce a higher-level policy called the RiskPolicy on top of fixed corporate security rules and policies.
+
+In order to be able to implement such Risk Policies and to evaluate them, we have implemented a GUI that allows for easy complex policy creation and edition and a policy evaluator that uses the library [[EvalEx][https://github.com/uklimaschewski/EvalEx]] in order to evaluate the logical expression derived from the policy against any given values for the variables present in it.
+Following, we present and explain both the policy editor and the policy evaluator functionalities.
 
 ##### Complex Risk Policies Editor
 ![Muses GUI complex risk policies editor](https://github.com/jmseigneur/opprim-sim/blob/master/Muses%20Sim/images/policy_editor_zoom.png)
