@@ -39,10 +39,16 @@ Following, we present and explain both the policy editor and the policy evaluato
 ##### Complex Risk Policies Editor
 ![Muses GUI complex risk policies editor](https://github.com/jmseigneur/opprim-sim/blob/master/Muses%20Sim/images/policy_editor_zoom.png)
 
-The risk policies interface presents the user with the possibility of defining new risk policies to use in the simulation, which will affect the decision computation function for a given access request. A new policy should specify its name, and a risk threshold value that will be used in the decision function for computation purposes.
+The complex Risk Policy GUI is composed of different dropdown lists which display each of the elements required to formulate a complex risk policy. It allows for quick and easy element selection and edition, but it does not check the correctness of the expression automatically, which is left to the user to verify. In later stages we might add auto-correcting or error detection functionalities.
+
+Using the GUI, our textual policy presented in the introduction section will be written like can be seen in the previous figure.
 
 ##### Complex Risk Policies Evaluator
 ![Muses GUI complex risk policies evaluator](https://github.com/jmseigneur/opprim-sim/blob/master/Muses%20Sim/images/policy_evaluator_zoom.png)
+
+The policy evaluation GUI consists on a policy selector in order to choose the policy which is going to be evaluated and value assignment fields for each of the arguments that can be present in the complex policy.
+
+After having selected the desired policy to evaluate and having filled in the required values, we transform the policy expression into its pure logical form, and proceed to evaluate it using EvalEx. We can at any given time change any value and reevaluate the policy in order to see if it fully complies with its original intention. The pure logical format and the policy evaluation result for our sample policy can be seen in the figure above.
 
 ### Clues
 ![Muses GUI clues menu](https://github.com/jmseigneur/opprim-sim/blob/master/Muses%20Sim/images/clues.png)
