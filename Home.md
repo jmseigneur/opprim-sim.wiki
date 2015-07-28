@@ -1,6 +1,8 @@
 ##  Welcome to the OPPRIM Simulator wiki!
 
-> OPPRIM is a Java simulator with a Swing GUI to evaluate opportunity-enabled risk management (OPPRIM), especially as part of the [MUSES](https://www.musesproject.eu/) project.
+> OPPRIM is a Java simulator with a Swing GUI to evaluate opportunity-enabled risk management (OPPRIM), defined in the following papers, and especially as part of the [MUSES](https://www.musesproject.eu/) project:
+* "Formal Modeling and Verification of Opportunity-enabled Risk Management", A. Aldini, J.-M. Seigneur, C. Ballester Lafuente, X. Titi, J. Guislain, in Proceedings of Trustcom International Symposium on Recent Advances of Trust, Security and Privacy in Computing and Communications, IEEE, 2015.
+* [ OPPRIM: Opportunity-Enabled Risk Management for Trust and Risk-Aware Asset Access Decision-Making](https://archive-ouverte.unige.ch/unige:46443)
 
 ![Muses GUI main window](https://github.com/jmseigneur/opprim-sim/blob/master/Muses%20Sim/images/opprim-sim-gui-ex.png)
 
