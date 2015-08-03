@@ -15,4 +15,6 @@ As can be seen in the image, the main interface window has four menus:
 
 4. [**Help menu**](https://github.com/jmseigneur/opprim-sim/wiki/Help), which redirects to this wiki.
 
+5. [**Connection**](https://github.com/jmseigneur/opprim-sim/wiki/Connection), Redirects to the Admin client side or the User client panel.
+
 In the following subsections we will explain each of the menus in detail and how to use the different options available.
