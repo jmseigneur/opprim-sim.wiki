@@ -45,4 +45,4 @@ Else the access wasn't granted you would access an other panel.
 After that the Opprim Simulator will check the risque policy and the potential loss and will define if he will give you the access to the asset or not 
 
 ![Access](https://github.com/jmseigneur/opprim-sim/blob/master/Muses%20Sim/images/opprim-sim-usergranted.png)
-(https://github.com/jmseigneur/opprim-sim/blob/master/Muses%20Sim/images/opprim-sim-userdenied.png)
+![Access](https://github.com/jmseigneur/opprim-sim/blob/master/Muses%20Sim/images/opprim-sim-userdenied.png)
